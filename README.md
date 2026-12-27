@@ -35,6 +35,12 @@ The 0 Ω resistors are links that carry signals over other traces, since the boa
 - `library/`: custom symbols, footprints and 3D models
 - `photos/`: schematic, layout and build photos
 
+## 3D renders
+
+| Top | Bottom |
+| --- | --- |
+| ![3D render of the top of the board](photos/04-3d-render-top.webp) | ![3D render of the bottom of the board](photos/05-3d-render-bottom.webp) |
+
 ## Build photos
 
 | Etch resist applied | Etched and drilled | Soldered, with jumpers |
