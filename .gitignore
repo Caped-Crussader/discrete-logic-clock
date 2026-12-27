@@ -1,0 +1,13 @@
+# KiCad local history, backups and per-user state
+.history/
+*-backups/
+*.kicad_prl
+*.bak
+*.lck
+*-bak
+~*
+_autosave-*
+fp-info-cache
+
+# Duplicate of gerbers/
+gerbers.rar
